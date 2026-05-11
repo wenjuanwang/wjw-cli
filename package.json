@@ -1,0 +1,43 @@
+{
+  "name": "@wenjuanwang/wjw-cli",
+  "version": "0.1.3",
+  "description": "问卷网（wenjuan.com）命令行工具：在终端管理问卷、收集与开放能力（TypeScript）",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "wjw": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "references"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "pack": "npm run build && npm pack",
+    "publish:npm": "npm publish",
+    "wjw": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "问卷网",
+    "wjw",
+    "wenjuan.com",
+    "wenjuanwang",
+    "survey",
+    "cli",
+    "typescript"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}
